@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: poppins sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(images/pexels-tracehudson-2365457.jpg);
+    background-size: cover;
+    min-height: 100vh;
+}
+.wrapper{
+    height: 50%;
+    width: 420px;
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    padding: 10px;
+    backdrop-filter: blur(10px);
+}
+.hd{
+    font-size: 26px;
+    text-align: center;
+}
+.input-box{
+    width: 100%;
+    
+}
+input{
+    width: 100%;
+    height: 100%;
+    padding: 8px 5px;
+    margin: 10px 0;
+    background: transparent;
+    border: none;
+    outline: 2px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 18px;
+    color: #fff;
+    font-size: 20px;
+    padding: 10px 15px;
+}
+input::placeholder{
+    color: #fff;
+}
+.rem-for{
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+}
+.rem-for a{
+    color: #fff;
+    text-decoration: none;
+    margin-right: 3px;
+    padding: 10px 8px;
+}
+a:hover{
+    text-decoration: underline;
+}
+.btt{
+    width: 100%;
+    height: 40px;
+    border: none;
+    outline: none;
+    border: 2px rgb(0, 0, 0, .2);
+    border-radius: 40px;
+    font-size: 20px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .2);
+    color: #333;
+    font-weight: 600;
+    cursor: pointer;
+}
+.create p{
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.create a{
+    color: #fff;
+    text-decoration: none;
+}
+.create a:hover{
+    text-decoration: underline;
+}
